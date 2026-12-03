@@ -1,0 +1,14 @@
+VERSION "1.0"
+
+NS_ :
+
+BS_:
+
+BU_: VehicleECU DashboardECU
+
+BO_ 256 VehicleData: 8 VehicleECU
+ SG_ VehicleSpeed : 0|16@1+ (0.1,0) [0|120] "km/h" DashboardECU
+ SG_ EngineRPM : 16|16@1+ (1,0) [0|5000] "rpm" DashboardECU
+ SG_ CoolantTemperature : 32|8@1+ (1,-40) [-40|215] "degC" DashboardECU
+ SG_ FuelLevel : 40|8@1+ (0.5,0) [0|100] "%" DashboardECU
+ SG_ BatteryVoltage : 48|16@1+ (0.01,0) [0|655.35] "V" DashboardECU
